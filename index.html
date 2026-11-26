@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GYM+: entrenamiento, membresías, instalaciones y acompañamiento profesional.">
+    <title>GYM+ | Sé fuerte</title>
+    <link rel="stylesheet" href="./style.css?v=11">
+    <link rel="icon" href="images/icono.png">
+</head>
+
+<body>
+
+    <!-- =========================
+         HERO / PORTADA
+    ========================== -->
+    <header class="hero" id="inicio">
+
+        <div class="hero-bg-layer is-active" id="heroBgA"></div>
+        <div class="hero-bg-layer" id="heroBgB"></div>
+        <div class="hero-shade"></div>
+
+        <div class="nav-wrap">
+            <div class="nav container">
+                <a href="#inicio" class="logo">GYM<span>+</span></a>
+
+                <input type="checkbox" id="menu">
+                <label for="menu" class="menu-toggle" aria-label="Abrir menú">
+                    <span></span><span></span><span></span>
+                </label>
+
+                <nav class="navbar">
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#planes">Planes</a></li>
+                        <li><a href="#instalaciones">Instalaciones</a></li>
+                        <li><a href="#entrenadores">Entrenadores</a></li>
+                        <li><a href="#rutinas">Rutinas</a></li>
+                        <li><a href="#registro-coach">Ser coach</a></li>
+                        <li><a href="#inscripcion">Inscripción</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+
+                    <a href="#inscripcion" class="nav-cta open-signup-modal">
+                        Inscríbete ya
+                    </a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="hero-content container">
+            <div class="hero-copy" id="heroCopy">
+                <span class="eyebrow" id="heroEyebrow">TU MEJOR VERSIÓN EMPIEZA HOY</span>
+
+                <h1 id="heroTitle">
+                    Sé fuerte.
+                    <span>Entrena sin límites.</span>
+                </h1>
+
+                <p id="heroDescription">
+                    Equipos modernos, espacios profesionales y entrenadores que te acompañan
+                    para que alcances tus metas de forma segura y constante.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#planes" class="btn btn-red" id="heroPrimary">Ver planes</a>
+                    <a href="#instalaciones" class="btn btn-ghost" id="heroSecondary">Conoce el gimnasio</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong id="heroStat1Value">+60</strong>
+                        <span id="heroStat1Label">Equipos</span>
+                    </div>
+                    <div>
+                        <strong id="heroStat2Value">7 días</strong>
+                        <span id="heroStat2Label">A la semana</span>
+                    </div>
+                    <div>
+                        <strong id="heroStat3Value">100%</strong>
+                        <span id="heroStat3Label">Compromiso</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="hero-arrow hero-prev" id="heroPrev" type="button" aria-label="Anterior">‹</button>
+        <button class="hero-arrow hero-next" id="heroNext" type="button" aria-label="Siguiente">›</button>
+
+        <div class="hero-dots" id="heroDots"></div>
+        <div class="hero-progress"><span id="heroProgress"></span></div>
+    </header>
+
+
+    <!-- =========================
+         SEDE
+    ========================== -->
+    <section class="section section-light" id="sede">
+        <div class="container">
+            <div class="split-card">
+                <div class="split-media">
+                    <img src="images/club.webp" alt="Área principal del gimnasio">
+                </div>
+
+                <div class="split-copy">
+                    <span class="kicker">NUESTRA SEDE</span>
+                    <h2>Un espacio diseñado para <span>entrenar en serio</span></h2>
+
+                    <p>
+                        Un entorno amplio y moderno con áreas de fuerza, cardio y entrenamiento funcional.
+                        Todo organizado para que puedas concentrarte en tu progreso.
+                    </p>
+
+                    <div class="feature-pills">
+                        <span>Fuerza</span>
+                        <span>Cardio</span>
+                        <span>Funcional</span>
+                    </div>
+
+                    <a href="#instalaciones" class="text-link">Conoce las instalaciones →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================
+         PLANES
+    ========================== -->
+    <section class="section plans-section" id="planes">
+        <div class="container">
+            <div class="section-heading section-heading-dark">
+                <span class="kicker">MEMBRESÍAS</span>
+                <h2>Elige tu plan y <span>empieza hoy</span></h2>
+                <p>Tres opciones claras para entrenar según tus objetivos y tu ritmo.</p>
+            </div>
+
+            <div class="plans-grid">
+                <article class="plan-card featured">
+                    <span class="plan-badge">Más elegido</span>
+                    <h3>Plan Black</h3>
+                    <p>La experiencia completa para quienes quieren más beneficios.</p>
+
+                    <div class="price"><small>RD$</small>2,990 <span>/mes</span></div>
+
+                    <a href="#inscripcion" data-plan="Plan Black" class="btn btn-red full open-signup-modal">
+                        Inscríbete ya
+                    </a>
+
+                    <ul>
+                        <li>✓ Acceso ilimitado</li>
+                        <li>✓ Fuerza y cardio</li>
+                        <li>✓ Clases grupales</li>
+                        <li>✓ Evaluación inicial</li>
+                        <li>✓ Invitados 2 veces al mes</li>
+                        <li>✓ Asesoría de entrenamiento</li>
+                    </ul>
+                </article>
+
+                <article class="plan-card">
+                    <h3>Plan Fit</h3>
+                    <p>Todo lo necesario para construir una rutina constante.</p>
+
+                    <div class="price"><small>RD$</small>1,990 <span>/mes</span></div>
+
+                    <a href="#inscripcion" data-plan="Plan Fit" class="btn btn-red full open-signup-modal">
+                        Inscríbete ya
+                    </a>
+
+                    <ul>
+                        <li>✓ Acceso ilimitado</li>
+                        <li>✓ Fuerza y cardio</li>
+                        <li>✓ Clases grupales</li>
+                        <li>✓ Evaluación inicial</li>
+                        <li class="muted">— Invitados mensuales</li>
+                        <li class="muted">— Asesoría personalizada</li>
+                    </ul>
+                </article>
+
+                <article class="plan-card">
+                    <h3>Plan Smart</h3>
+                    <p>Una opción flexible para comenzar a entrenar a tu manera.</p>
+
+                    <div class="price"><small>RD$</small>1,490 <span>/mes</span></div>
+
+                    <a href="#inscripcion" data-plan="Plan Smart" class="btn btn-red full open-signup-modal">
+                        Inscríbete ya
+                    </a>
+
+                    <ul>
+                        <li>✓ Acceso al gimnasio</li>
+                        <li>✓ Fuerza y cardio</li>
+                        <li class="muted">— Clases grupales</li>
+                        <li class="muted">— Evaluación inicial</li>
+                        <li class="muted">— Invitados mensuales</li>
+                        <li class="muted">— Asesoría personalizada</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================
+         INSTALACIONES
+    ========================== -->
+    <section class="section section-soft" id="instalaciones">
+        <div class="container">
+            <div class="section-heading">
+                <span class="kicker">VIVE LA EXPERIENCIA</span>
+                <h2>Todo lo que necesitas para <span>superarte</span></h2>
+                <p>Solo tres áreas destacadas para mantener la página limpia, clara y visual.</p>
+            </div>
+
+            <div class="facility-grid">
+                <article class="facility-card facility-large">
+                    <img src="images/club.webp" alt="Área de peso libre y fuerza">
+                    <div class="facility-overlay"></div>
+                    <div class="facility-copy">
+                        <span>01</span>
+                        <h3>Peso libre y fuerza</h3>
+                        <p>Equipos para desarrollar fuerza, técnica y masa muscular.</p>
+                    </div>
+                </article>
+
+                <article class="facility-card">
+                    <img src="images/functional.webp" alt="Área funcional">
+                    <div class="facility-overlay"></div>
+                    <div class="facility-copy">
+                        <span>02</span>
+                        <h3>Área funcional</h3>
+                        <p>Movilidad, resistencia y ejercicios dinámicos.</p>
+                    </div>
+                </article>
+
+                <article class="facility-card">
+                    <img src="images/boxing.webp" alt="Área de boxeo y acondicionamiento">
+                    <div class="facility-overlay"></div>
+                    <div class="facility-copy">
+                        <span>03</span>
+                        <h3>Boxing & conditioning</h3>
+                        <p>Cardio, coordinación y sesiones de alta energía.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================
+         COACHES
+    ========================== -->
+    <section class="section coach-section" id="entrenadores">
+        <div class="container coach-layout">
+            <div class="coach-copy">
+                <span class="kicker">ACOMPAÑAMIENTO REAL</span>
+                <h2>Entrena con <span>profesionales</span></h2>
+
+                <p>
+                    No importa si estás comenzando o si ya tienes experiencia.
+                    Nuestros coaches pueden ayudarte a organizar tu rutina,
+                    corregir técnica y mantener el enfoque.
+                </p>
+
+                <div class="coach-steps">
+                    <div>
+                        <span>01</span>
+                        <p><strong>Evaluación inicial</strong><small>Conoce tu punto de partida.</small></p>
+                    </div>
+                    <div>
+                        <span>02</span>
+                        <p><strong>Rutina adaptada</strong><small>Entrena según tu nivel.</small></p>
+                    </div>
+                    <div>
+                        <span>03</span>
+                        <p><strong>Seguimiento</strong><small>Mide tu progreso con frecuencia.</small></p>
+                    </div>
+                </div>
+
+                <button class="btn btn-red coach-open" id="openCoachChat" type="button">
+                    Hablar con un coach
+                </button>
+            </div>
+
+            <div class="coach-visual">
+                <div class="coach-image coach-image-main">
+                    <img src="images/coach-men.webp" alt="Coach guiando a un cliente">
+                    <span>Entrenamiento personal</span>
+                </div>
+
+                <div class="coach-image coach-image-small">
+                    <img src="images/coach-women.webp" alt="Coach asesorando a una clienta">
+                    <span>Seguimiento y técnica</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================
+         CREADOR DE RUTINAS
+    ========================== -->
+    <section class="section section-light gym-extra-section" id="rutinas">
+        <div class="container">
+            <div class="section-heading">
+                <span class="kicker">PLANIFICA TU ENTRENAMIENTO</span>
+                <h2>Crea tu <span>rutina</span></h2>
+                <p>Elige un grupo muscular y organiza tus ejercicios, series y repeticiones.</p>
+            </div>
+            <div class="extra-panel">
+                <form id="routineForm" class="extra-form">
+                    <input type="hidden" name="id" id="routineId">
+                    <div class="extra-form-grid">
+                        <div class="form-group">
+                            <label for="routineName">Nombre de la rutina</label>
+                            <input id="routineName" name="nombre" type="text" placeholder="Ej. Pecho y fuerza" maxlength="70" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="routineMuscle">Grupo muscular</label>
+                            <select id="routineMuscle" name="grupoMuscular" required>
+                                <option value="">Selecciona un grupo</option>
+                                <option>Pecho</option><option>Espalda</option><option>Piernas</option>
+                                <option>Glúteos</option><option>Hombros</option><option>Bíceps</option>
+                                <option>Tríceps</option><option>Abdomen</option><option>Cuerpo completo</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="routineLevel">Nivel</label>
+                            <select id="routineLevel" name="nivel" required>
+                                <option value="Principiante">Principiante</option><option value="Intermedio">Intermedio</option><option value="Avanzado">Avanzado</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="routine-exercise-heading"><h3>Ejercicios</h3><button type="button" class="btn btn-ghost-dark" id="addExercise">+ Agregar ejercicio</button></div>
+                    <div id="exerciseList" class="exercise-list">
+                        <div class="exercise-row">
+                            <input name="ejercicio" type="text" placeholder="Nombre del ejercicio" maxlength="80" required>
+                            <input name="series" type="number" min="1" max="20" placeholder="Series" required>
+                            <input name="repeticiones" type="text" placeholder="Repeticiones (ej. 10-12)" maxlength="20" required>
+                            <button type="button" class="remove-exercise" aria-label="Eliminar ejercicio">×</button>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="routineNotes">Notas (opcional)</label>
+                        <textarea id="routineNotes" name="notas" rows="3" maxlength="300" placeholder="Descansos, recomendaciones o indicaciones..."></textarea>
+                    </div>
+                    <div class="crud-form-actions"><button class="btn btn-red" type="submit" id="saveRoutine">Guardar rutina</button><button class="btn btn-ghost-dark" type="button" id="cancelRoutineEdit" hidden>Cancelar edición</button></div>
+                    <p class="extra-status" id="routineStatus" role="status"></p>
+                </form>
+                <div class="saved-routines">
+                    <h3>Rutinas creadas</h3>
+                    <div id="routineResults"><p class="extra-empty">Todavía no hay rutinas guardadas.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         REGISTRO DE COACHES
+    ========================== -->
+    <section class="section section-soft gym-extra-section" id="registro-coach">
+        <div class="container">
+            <div class="section-heading">
+                <span class="kicker">FORMA PARTE DEL EQUIPO</span>
+                <h2>¿Eres <span>entrenador?</span></h2>
+                <p>Completa este formulario y nuestro equipo se pondrá en contacto contigo.</p>
+            </div>
+            <div class="extra-panel coach-register-panel">
+                <form id="coachForm" class="extra-form">
+                    <input type="hidden" name="id" id="coachId">
+                    <div class="extra-form-grid">
+                        <div class="form-group"><label for="coachName">Nombre completo</label><input id="coachName" name="nombre" type="text" minlength="3" maxlength="80" required placeholder="Tu nombre"></div>
+                        <div class="form-group"><label for="coachEmail">Correo electrónico</label><input id="coachEmail" name="correo" type="email" maxlength="100" required placeholder="correo@ejemplo.com"></div>
+                        <div class="form-group"><label for="coachPhone">Teléfono</label><input id="coachPhone" name="telefono" type="tel" maxlength="20" required placeholder="809-000-0000"></div>
+                        <div class="form-group"><label for="coachSpecialty">Especialidad</label><select id="coachSpecialty" name="especialidad" required><option value="">Selecciona tu especialidad</option><option>Musculación</option><option>Entrenamiento funcional</option><option>Entrenamiento personal</option><option>Preparación física</option><option>Nutrición deportiva</option><option>Otra</option></select></div>
+                        <div class="form-group"><label for="coachExperience">Experiencia</label><select id="coachExperience" name="experiencia" required><option value="">Selecciona tu experiencia</option><option>Sin experiencia profesional</option><option>Menos de 1 año</option><option>1 a 3 años</option><option>4 a 6 años</option><option>Más de 6 años</option></select></div>
+                    </div>
+                    <div class="form-group"><label for="coachAbout">Cuéntanos brevemente sobre ti (opcional)</label><textarea id="coachAbout" name="descripcion" rows="3" maxlength="400" placeholder="Certificaciones, formación o información adicional..."></textarea></div>
+                    <div class="crud-form-actions"><button class="btn btn-red" type="submit" id="sendCoach">Enviar solicitud</button><button class="btn btn-ghost-dark" type="button" id="cancelCoachEdit" hidden>Cancelar edición</button></div>
+                    <p class="extra-status" id="coachStatus" role="status"></p>
+                </form>
+                <div class="saved-routines coach-admin-list">
+                    <h3>Solicitudes de coaches registradas</h3>
+                    <p class="extra-help">Desde aquí puedes consultar, editar o eliminar las solicitudes recibidas.</p>
+                    <div id="coachResults"><p class="extra-empty">Cargando solicitudes...</p></div>
+                    <p class="extra-status" id="coachAdminStatus" role="status"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         INSCRIPCIÓN
+    ========================== -->
+    <section class="section signup-section" id="inscripcion">
+        <div class="container">
+            <div class="signup-banner">
+                <div>
+                    <span class="kicker">INSCRIPCIÓN</span>
+                    <h2>¿Listo para empezar?</h2>
+                    <p>Completa tu inscripción en pocos minutos y da el primer paso hacia tu mejor versión.</p>
+                </div>
+
+                <a href="#inscripcion" class="btn btn-red open-signup-modal">
+                    Inscribirme ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================
+         CTA LIMPIO / SIN IMAGEN
+    ========================== -->
+    <section class="final-cta">
+        <div class="container final-cta-inner">
+            <span class="kicker">NO LO DEJES PARA DESPUÉS</span>
+            <h2>Tu mejor versión se construye <span>entrenando.</span></h2>
+            <p>Da el primer paso hoy y conviértelo en un hábito.</p>
+
+            <a href="#inscripcion" class="btn btn-red open-signup-modal">
+                Quiero comenzar
+            </a>
+        </div>
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer" id="contacto">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#inicio" class="logo">GYM<span>+</span></a>
+                <p>Entrena fuerte. Vive mejor.</p>
+
+                <div class="socials">
+                    <a href="#" aria-label="Instagram" title="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook" title="Facebook">FB</a>
+                    <a href="#" aria-label="TikTok" title="TikTok">TK</a>
+                    <a href="#" aria-label="YouTube" title="YouTube">YT</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>GYM+</h4>
+                <a href="#inicio">Inicio</a>
+                <a href="#instalaciones">Instalaciones</a>
+                <a href="#entrenadores">Entrenadores</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Planes</h4>
+                <a href="#planes">Plan Black</a>
+                <a href="#planes">Plan Fit</a>
+                <a href="#planes">Plan Smart</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <a href="tel:+18293308619">829-330-8619</a>
+                <a href="mailto:contacto@gym.com">contacto@gym.com</a>
+                <span>Lun - Dom · 5:00 AM - 11:00 PM</span>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 GYM+. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- =========================
+         MODAL DE INSCRIPCIÓN (formulario HTML propio)
+         Reemplaza al formulario externo que se usaba antes.
+         Los datos se envían con fetch() a /api/inscripcion (server.js).
+    ========================== -->
+    <div class="signup-modal" id="signupModal" aria-hidden="true">
+
+        <!-- Fondo oscuro: al hacer clic se cierra el modal -->
+        <div class="modal-backdrop" data-close-signup></div>
+
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+
+            <!-- Botón X para cerrar -->
+            <button class="modal-close" type="button" aria-label="Cerrar" data-close-signup>×</button>
+
+            <!-- Columna izquierda: texto informativo -->
+            <aside class="modal-side">
+                <a href="#inicio" class="logo">GYM<span>+</span></a>
+                <span class="kicker">INSCRIPCIÓN</span>
+                <h2 id="signupTitle">Empieza tu cambio hoy.</h2>
+                <p>Completa tus datos y nuestro equipo podrá orientarte con el plan que más te convenga.</p>
+
+                <ul>
+                    <li>✓ Registro rápido</li>
+                    <li>✓ Selección de membresía</li>
+                    <li>✓ Horario preferido</li>
+                    <li>✓ Objetivo de entrenamiento</li>
+                </ul>
+            </aside>
+
+            <!-- Columna derecha: el formulario -->
+            <div class="modal-form">
+                <div class="form-scroll">
+
+                    <!-- novalidate: la validación la hacemos nosotros en JS para mostrar mensajes en español -->
+                    <form id="signupForm" class="signup-form" novalidate>
+
+                        <h3 class="form-title">Inscripción GYM+</h3>
+                        <p class="form-subtitle">Completa tus datos y da el primer paso hacia tu mejor versión.</p>
+
+                        <!-- ---------- DATOS PERSONALES ---------- -->
+
+                        <!-- Nombre completo (obligatorio) -->
+                        <div class="form-group">
+                            <label for="fNombre">Nombre completo <b>*</b></label>
+                            <input type="text" id="fNombre" name="nombre" placeholder="Ej: Juan Pérez"
+                                   autocomplete="name" minlength="3" maxlength="80" required>
+                            <small class="field-error" data-error-for="nombre"></small>
+                        </div>
+
+                        <div class="form-row">
+                            <!-- Teléfono / WhatsApp (obligatorio) -->
+                            <div class="form-group">
+                                <label for="fTelefono">Teléfono / WhatsApp <b>*</b></label>
+                                <input type="tel" id="fTelefono" name="telefono" placeholder="809-000-0000"
+                                       autocomplete="tel" inputmode="tel" maxlength="20" required>
+                                <small class="field-error" data-error-for="telefono"></small>
+                            </div>
+
+                            <!-- Correo electrónico (obligatorio) -->
+                            <div class="form-group">
+                                <label for="fCorreo">Correo electrónico <b>*</b></label>
+                                <input type="email" id="fCorreo" name="correo" placeholder="correo@ejemplo.com"
+                                       autocomplete="email" maxlength="100" required>
+                                <small class="field-error" data-error-for="correo"></small>
+                            </div>
+                        </div>
+
+                        <!-- ---------- MEMBRESÍA ---------- -->
+
+                        <!-- Selección de plan: botones de opción (radio). Se preselecciona desde las tarjetas de planes -->
+                        <fieldset class="form-group">
+                            <legend>Plan de membresía <b>*</b></legend>
+                            <div class="option-grid">
+                                <label class="option-card">
+                                    <input type="radio" name="plan" value="Plan Black" required>
+                                    <span><strong>Plan Black</strong><small>RD$2,990 /mes</small></span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="plan" value="Plan Fit">
+                                    <span><strong>Plan Fit</strong><small>RD$1,990 /mes</small></span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="plan" value="Plan Smart">
+                                    <span><strong>Plan Smart</strong><small>RD$1,490 /mes</small></span>
+                                </label>
+                            </div>
+                            <small class="field-error" data-error-for="plan"></small>
+                        </fieldset>
+
+                        <!-- ---------- PREFERENCIAS DE ENTRENAMIENTO ---------- -->
+
+                        <div class="form-row">
+                            <!-- Horario preferido (lista desplegable) -->
+                            <div class="form-group">
+                                <label for="fHorario">Horario preferido <b>*</b></label>
+                                <select id="fHorario" name="horario" required>
+                                    <option value="">Selecciona un horario</option>
+                                    <option>Mañana (5:00 AM - 12:00 PM)</option>
+                                    <option>Tarde (12:00 PM - 6:00 PM)</option>
+                                    <option>Noche (6:00 PM - 11:00 PM)</option>
+                                </select>
+                                <small class="field-error" data-error-for="horario"></small>
+                            </div>
+
+                            <!-- Objetivo de entrenamiento (lista desplegable) -->
+                            <div class="form-group">
+                                <label for="fObjetivo">Objetivo de entrenamiento <b>*</b></label>
+                                <select id="fObjetivo" name="objetivo" required>
+                                    <option value="">Selecciona un objetivo</option>
+                                    <option>Perder peso</option>
+                                    <option>Ganar masa muscular</option>
+                                    <option>Mejorar condición física</option>
+                                    <option>Tonificar</option>
+                                    <option>Otro</option>
+                                </select>
+                                <small class="field-error" data-error-for="objetivo"></small>
+                            </div>
+                        </div>
+
+                        <!-- Comentarios (opcional) -->
+                        <div class="form-group">
+                            <label for="fComentarios">Comentarios <span class="optional">(opcional)</span></label>
+                            <textarea id="fComentarios" name="comentarios" rows="3" maxlength="400"
+                                      placeholder="Cuéntanos si tienes alguna lesión, duda o requerimiento especial."></textarea>
+                        </div>
+
+                        <!-- Aceptación de contacto (obligatorio) -->
+                        <div class="form-group">
+                            <label class="check-line">
+                                <input type="checkbox" name="acepta" required>
+                                <span>Acepto que GYM+ me contacte para dar seguimiento a mi inscripción. <b>*</b></span>
+                            </label>
+                            <small class="field-error" data-error-for="acepta"></small>
+                        </div>
+
+                        <!-- Mensaje de resultado (éxito o error del envío) -->
+                        <div class="form-status" id="signupStatus" role="status" aria-live="polite"></div>
+
+                        <!-- Botón de envío -->
+                        <button type="submit" class="btn btn-red full" id="signupSubmit">Enviar inscripción</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =========================
+         CHAT GYM+ COACH
+    ========================== -->
+    <div class="coach-chat-overlay" id="coachChat">
+        <div class="coach-chat">
+            <div class="chat-header">
+                <div>
+                    <h3>GYM+ Coach</h3>
+                    <span>● En línea</span>
+                </div>
+                <button id="closeCoachChat" type="button" aria-label="Cerrar chat">✕</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">
+                    <p>👋 ¡Hola! Soy el asistente virtual de GYM+. Estoy aquí para orientarte antes de comunicarte con uno de nuestros coaches.</p>
+                </div>
+
+                <div class="message bot">
+                    <p>¿En qué puedo ayudarte?</p>
+                </div>
+
+                <div class="quick-options">
+                    <button type="button" onclick="quickMessage('Quiero conocer los planes')">Ver planes</button>
+                    <button type="button" onclick="quickMessage('Quiero empezar a entrenar')">Empezar a entrenar</button>
+                    <button type="button" onclick="quickMessage('¿Cuál es el horario?')">Horarios</button>
+                    <button type="button" class="human-btn" onclick="openHumanCoach()">Hablar con un coach humano</button>
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Escribe tu mensaje...">
+                <button id="sendMessage" type="button" aria-label="Enviar">➤</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="./hero-slider.js?v=10"></script>
+    <script src="./chat.js?v=11"></script>
+
+    <!-- Lógica del formulario de inscripción (abrir/cerrar modal, validación y envío) -->
+    <script src="./inscripcion.js?v=2"></script>
+    <script src="./gym-extra.js?v=4"></script>
+</body>
+</html>
