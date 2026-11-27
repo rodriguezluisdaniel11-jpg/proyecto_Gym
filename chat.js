@@ -56,7 +56,7 @@ async function getBotResponse(text) {
     addTypingIndicator();
 
     try {
-        const response = await fetch("./api/chat.php", {
+        const response = await fetch("./api/chat", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

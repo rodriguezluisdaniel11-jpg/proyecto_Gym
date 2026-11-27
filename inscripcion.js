@@ -4,7 +4,7 @@
    1) Abrir y cerrar el modal
    2) Preseleccionar el plan según el botón que se presionó
    3) Validar los campos (mensajes en español)
-   4) Enviar los datos al servidor (/api/inscripcion)
+   4) Enviar los datos al servidor (POST api/inscripcion)
 ===================================================== */
 
 /* ---------- 1. REFERENCIAS A ELEMENTOS DEL HTML ---------- */
@@ -145,7 +145,7 @@ signupForm.addEventListener('submit', async event => {
     signupSubmit.textContent = 'Enviando...';
 
     try {
-        const respuesta = await fetch('./api/inscripcion.php', {
+        const respuesta = await fetch('./api/inscripcion', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(datos)

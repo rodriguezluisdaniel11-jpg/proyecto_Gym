@@ -1,3 +1,10 @@
+-- =====================================================
+-- GYM+ · Base de datos (MySQL / MariaDB)
+-- Importar en phpMyAdmin: pestaña "Importar" > elegir este archivo > Continuar.
+-- Crea la base de datos gym_plus y sus 4 tablas (no borra datos existentes).
+-- Opcional: luego importar database/datos_ejemplo.sql para cargar datos de prueba.
+-- =====================================================
+
 CREATE DATABASE IF NOT EXISTS gym_plus CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE gym_plus;
 
@@ -27,6 +34,7 @@ CREATE TABLE IF NOT EXISTS coaches (
     especialidad VARCHAR(60) NOT NULL,
     experiencia VARCHAR(40) NOT NULL,
     descripcion VARCHAR(400) NULL,
+    certificado VARCHAR(120) NULL,
     fecha_solicitud TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB;
 

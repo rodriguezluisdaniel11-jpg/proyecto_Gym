@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="GYM+: entrenamiento, membresías, instalaciones y acompañamiento profesional.">
     <title>GYM+ | Sé fuerte</title>
-    <link rel="stylesheet" href="./style.css?v=11">
+    <link rel="stylesheet" href="./style.css?v=12">
     <link rel="icon" href="images/icono.png">
 </head>
 
@@ -376,6 +376,7 @@
                         <div class="form-group"><label for="coachExperience">Experiencia</label><select id="coachExperience" name="experiencia" required><option value="">Selecciona tu experiencia</option><option>Sin experiencia profesional</option><option>Menos de 1 año</option><option>1 a 3 años</option><option>4 a 6 años</option><option>Más de 6 años</option></select></div>
                     </div>
                     <div class="form-group"><label for="coachAbout">Cuéntanos brevemente sobre ti (opcional)</label><textarea id="coachAbout" name="descripcion" rows="3" maxlength="400" placeholder="Certificaciones, formación o información adicional..."></textarea></div>
+                    <div class="form-group"><label for="coachCert">Foto o PDF de tu certificado (opcional)</label><input id="coachCert" name="certificado" type="file" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf"><small class="extra-hint" id="coachCertHint">Formatos: JPG, PNG, WEBP o PDF · Máximo 5 MB</small></div>
                     <div class="crud-form-actions"><button class="btn btn-red" type="submit" id="sendCoach">Enviar solicitud</button><button class="btn btn-ghost-dark" type="button" id="cancelCoachEdit" hidden>Cancelar edición</button></div>
                     <p class="extra-status" id="coachStatus" role="status"></p>
                 </form>
@@ -475,7 +476,7 @@
     <!-- =========================
          MODAL DE INSCRIPCIÓN (formulario HTML propio)
          Reemplaza al formulario externo que se usaba antes.
-         Los datos se envían con fetch() a /api/inscripcion (server.js).
+         Los datos se envían con fetch() a api/inscripcion (PHP, ver api/controls/inscripcionController.php).
     ========================== -->
     <div class="signup-modal" id="signupModal" aria-hidden="true">
 
@@ -660,10 +661,10 @@
 
 
     <script src="./hero-slider.js?v=10"></script>
-    <script src="./chat.js?v=11"></script>
+    <script src="./chat.js?v=12"></script>
 
     <!-- Lógica del formulario de inscripción (abrir/cerrar modal, validación y envío) -->
-    <script src="./inscripcion.js?v=2"></script>
-    <script src="./gym-extra.js?v=4"></script>
+    <script src="./inscripcion.js?v=3"></script>
+    <script src="./gym-extra.js?v=6"></script>
 </body>
 </html>

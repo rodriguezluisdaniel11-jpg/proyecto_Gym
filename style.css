@@ -1650,3 +1650,8 @@ ul {
 .extra-help, .crud-date { color:#777; font-size:13px; }
 .coach-card { overflow-wrap:anywhere; }
 @media(max-width:650px) { .crud-form-actions, .crud-card-actions { align-items:stretch; } .crud-form-actions .btn, .crud-card-actions .btn, .crud-card-actions .btn-danger-outline { flex:1; } }
+
+/* Certificado del coach (archivo adjunto) */
+.extra-hint { display:block; margin-top:6px; color:#777; font-size:12.5px; }
+.extra-form input[type="file"] { padding:10px 12px; cursor:pointer; }
+.cert-link { display:inline-block; margin-top:2px; color:var(--red); font-size:14px; font-weight:600; text-decoration:underline; }

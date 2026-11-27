@@ -1,3 +1,6 @@
 .env
 node_modules/
 inscripciones.json
+uploads/certificados/*
+!uploads/certificados/.gitkeep
+!uploads/certificados/.htaccess

@@ -1,0 +1,10 @@
+# Enrutamiento: api/rutinas/5  ->  api/index.php?request=rutinas/5
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)$ index.php?request=$1 [QSA,L]
+
+# Mensajes de error (sintaxis correcta de Apache)
+ErrorDocument 403 "No tiene permisos para acceder"
+ErrorDocument 404 "La pagina que ha solicitado no existe"
+ErrorDocument 500 "La pagina presenta error de acceso"
